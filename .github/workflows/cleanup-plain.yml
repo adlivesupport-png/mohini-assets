@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          find . -path ./.git -prune -o -type f \( -iname '*.svga' -o -iname '*.webp' -o -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.gif' \) ! -iname '*.moh' -print -delete
+          git ls-files | grep -iE '\.(svga|webp|jpg|jpeg|png|gif)$' | while IFS= read -r f; do echo "Deleting $f"; rm -f "$f"; done
           rm -f .github/workflows/cleanup-plain.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
