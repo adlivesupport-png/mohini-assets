@@ -1,7 +1,7 @@
 {
- "version": "4.82",
+ "version": "4.83",
  "files": {
-  "index.html": "cb2f2040170c82b2ca1809d08296d652c2533e32a34d8f9ed262406cf00d52b2",
+  "index.html": "21c8ef7efd52e05722b94b4543e9e693e6a52c05dfc459834cb1971b595d0fca",
   "app.js": "6ce77b867718725e89c150869545f61a1ccaeb02eff1fcd81050887c111dfc3d",
   "app.css": "26b045b40c5b98fa162f96aea5ea58803ac44ed1dce312ece80f07762364349c"
  }
