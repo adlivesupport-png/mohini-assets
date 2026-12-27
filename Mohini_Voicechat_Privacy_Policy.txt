@@ -1,0 +1,43 @@
+Mohini Voicechat – Privacy Policy
+Last updated: 27 December 2026
+
+Mohini Voicechat ("the App", "we", "us") respects your privacy. This Privacy Policy explains what information we collect, how we use it, and your choices. The App is intended for users aged 18 and above.
+
+1. Information We Collect
+- Account information: email address and sign-in details through Firebase Authentication (email/password or Google Sign-In). We never store your password in our database.
+- Profile information: display name, profile photo, bio, date of birth (used only to show your age), gender, and country (auto-detected at sign-up).
+- Content you create: voice rooms, room name/photo/notice, chat messages, voice notes, photos, Moment posts, comments, gifts sent/received, and game activity.
+- Voice: live voice in rooms is transmitted in real time between users (WebRTC). We do not record or store your room voice conversations.
+- Device and usage data: basic technical information needed to run the App, such as device model, app version, and connection status.
+- Music: if you use Room Music, the App accesses songs on your device only with your permission, to play them in your room.
+
+2. How We Use Information
+- To create and manage your account and profile.
+- To provide live voice rooms, chat, gifts, ranking, games, and other App features.
+- To show your profile, name, photo, frame, badge and country to other users as part of normal App use.
+- To keep the App safe: moderation, blocking, reporting, and banning accounts that break our rules.
+- To fix bugs and improve the App.
+
+3. Sharing of Information
+We do not sell your personal information. Your public profile (name, photo, country, fans/following counts, frames and badges) is visible to other users of the App. We use Google Firebase services (Authentication, Realtime Database) to store and process data. Your email address is not shown to other users.
+
+4. Permissions
+- Microphone: to talk in voice rooms and record voice notes.
+- Camera / Photos: to set profile and room photos and post Moments.
+- Notifications: to keep the App running while you are in a room and to show important alerts.
+- Music/Audio files: only when you choose to play Room Music.
+
+5. Data Retention and Deletion
+Your account data is kept while your account is active. You may request deletion of your account and personal data by contacting us at the email below. Some records (for example, safety or transaction records) may be retained where required.
+
+6. Children
+Mohini Voicechat is for users aged 18 and above only. We do not knowingly collect information from anyone under 18. If you believe a minor is using the App, please contact us and we will remove the account.
+
+7. Safety
+Be polite and respectful. Any pornographic or vulgar content is strictly prohibited in Mohini. Once discovered, the account will be banned permanently. Please consciously abide by the regulations of the Mohini platform.
+
+8. Changes to This Policy
+We may update this Privacy Policy from time to time. The updated version will be posted on this page with a new "Last updated" date.
+
+9. Contact Us
+For any privacy question or data deletion request, contact us at: adlivesupport@gmail.com
