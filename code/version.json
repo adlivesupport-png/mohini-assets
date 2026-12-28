@@ -1,7 +1,7 @@
 {
- "version": "5.23",
+ "version": "5.24",
  "files": {
-  "index.html": "c02fec7ed85e5e49867ffb46e70c361f2007d5f04470eda4cff4b342284cc6e7",
+  "index.html": "46daee6c1fb981bc329c6df3e306fae387eb6bbbcfd1725f4c608bfcd5e57e01",
   "app.js": "e397d7821d4132545dd04772c672b2189aca89b5e7671c5c39c108afac381f04",
   "app.css": "434478ab18778301c89f3bce49224b0e7f083d632eef1cbd52c3f16fa2a7bc4e"
  }
