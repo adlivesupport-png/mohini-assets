@@ -1,0 +1,3 @@
+Photo safety checker assets.
+TensorFlow.js (tf.min.js) - Apache License 2.0 - https://github.com/tensorflow/tfjs
+NSFWJS MobileNetV2 model (model.json, group1-shard1of1) - MIT License - https://github.com/infinitered/nsfwjs
